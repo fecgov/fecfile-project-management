@@ -1,5 +1,17 @@
 ## FECfile+ Release Notes
 
+# December 4, 2026 (Sprint 99)
+
+## Bug fixes:
+
+- When entering or editing an in-kind receipt transaction for a Form 3X report, the purpose of disbursement for the in-kind out transaction is now read-only. 
+
+## System performance and security:
+
+- Several performance and security enhancements are included in this release.
+  
+_For a more detailed look at what has changed, refer to the technical release notes for our code repositories: [fecfile-web-app](https://github.com/fecgov/fecfile-web-app/releases), [fecfile-web-api](https://github.com/fecgov/fecfile-web-api/releases), [fecfile-api-proxy](https://github.com/fecgov/fecfile-api-proxy/releases), [fecfile-validate](https://github.com/fecgov/fecfile-validate/releases)._
+
 # November 19, 2026 (Sprint 98)
 
 ## Feature updates:
