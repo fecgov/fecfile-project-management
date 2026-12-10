@@ -1,6 +1,6 @@
 ## FECfile+ Release Notes
 
-# December 4, 2026 (Sprint 99)
+# December 7, 2026 (Sprint 99)
 
 ## Bug fixes:
 
