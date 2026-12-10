@@ -4,7 +4,7 @@
 
 ## Bug fixes:
 
-- When entering or editing an in-kind receipt transaction for a Form 3X report, the purpose of disbursement for the in-kind out transaction is now read-only. 
+- When entering or editing an in-kind receipt transaction on Schedule A for a Form 3X report, the purpose of disbursement for the in-kind out transaction on Schedule B is now read-only.
 
 ## System performance and security:
 
