@@ -4,10 +4,10 @@
 
 ## Bug fixes:
 
-- Updating an open Form 3X Termination report to another report type now resets the report version correctly.
+- Updating an “In progress” Form 3X from a report type of Termination to another report type will no longer result in the report still showing as Termination.
 - When adding a Form 3X partnership attribution memo, the contact lookup for individual no longer displays organization name field.
 - When adding or updating Form 3X receipt transactions with system-generated memos (such as earmark or PAC earmark), purpose of receipt no longer displays a validation message for character limitation because the field is system-generated and read-only.
-- Deletion of transactions in a Form 3X report now always triggers a recalculation to correctly reflect in the Detailed Summary Page totals.
+- Deletion of a transaction on Form 3X now always triggers a recalculation of totals on the summary and detailed summary pages.
 
 ## Design (UX/UI) enhancements:
 
