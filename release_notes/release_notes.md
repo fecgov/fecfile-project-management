@@ -1,5 +1,24 @@
 ## FECfile+ Release Notes
 
+# December 16, 2026 (Sprint 100)
+
+## Bug fixes:
+
+- Updating an “In progress” Form 3X from a report type of Termination to another report type will no longer result in the report still showing as Termination.
+- When adding a Form 3X partnership attribution memo, the contact lookup for individual no longer displays organization name field.
+- When adding or updating Form 3X receipt transactions with system-generated memos (such as earmark or PAC earmark), purpose of receipt no longer displays a validation message for character limitation because the field is system-generated and read-only.
+- Deletion of a transaction on Form 3X now always triggers a recalculation of totals on the summary and detailed summary pages.
+
+## Design (UX/UI) enhancements:
+
+- Minor UX/UI updates are included in this release.
+
+## System performance and security:
+
+- Several performance and security enhancements are included in this release.
+  
+_For a more detailed look at what has changed, refer to the technical release notes for our code repositories: [fecfile-web-app](https://github.com/fecgov/fecfile-web-app/releases), [fecfile-web-api](https://github.com/fecgov/fecfile-web-api/releases), [fecfile-api-proxy](https://github.com/fecgov/fecfile-api-proxy/releases), [fecfile-validate](https://github.com/fecgov/fecfile-validate/releases)._
+
 # December 7, 2026 (Sprint 99)
 
 ## Bug fixes:
